@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  margin-left: 20px;
+  margin-top: 25px;
+}
+
+.logo span {
+  font-size: 30px;
+  color: green;
+  margin-left: 3px;
+  font-family: "Arial", sans-serif;
+}
+/* h1 {
+  text-align: center;
+  font-size: 40px;
+  color: black;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-top: 20px;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+}
+p {
+  text-align: center;
+  font-size: 20px;
+  color: #555;
+  margin-top: 10px;
+  font-family: "Arial", sans-serif;
+} */
+
+.container {
+  border: 1px solid black;
+  border-radius: 20px;
+  width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  margin: 50px auto;
+  background-color: #fff;
+}
+
+.container span img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20%;
+  margin-left: 40px;
+}
+.download-text {
+  margin-left: 200px;
+  position: absolute;
+  white-space: nowrap;
+}
+.parsnal p {
+  margin-top: 50px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.container span {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  margin-right: 100%;
+  margin-bottom: 100px;
+  font-size: 30px;
+  gap: 50px;
+}
+
+.container span p {
+  font-size: 20px;
+  color: #555;
+  flex-direction: row;
+  margin-top: 5ppx;
+  font-family: "Arial", sans-serif;
+}
+.download-btn {
+  width: 400px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  background-color: #28d965;
+  color: black;
+  padding: 10px 20px;
+  border: 1px solid black;
+  border-radius: 30px;
+  font-size: 16px;
+  text-decoration: none;
+  font-family: sans-serif;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left: 1px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.download-btn:hover {
+  background-color: #22be57;
+}
+
+.download-btn i {
+  margin-left: 8px;
+  font-size: 18px;
+}
+
+.footer {
+  border: 1px solid black;
+  border-radius: 20px;
+  width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  margin: 50px auto;
+  background-color: #fff;
+  position: relative;
+  margin-bottom: 100px;
+  margin-top: 50px;
+  padding: 20px;
+  overflow: hidden;
+}
+.footer h2 {
+  position: absolute;
+  font-size: 50px;
+  color: black;
+  margin-right: 600px;
+  margin-bottom: 300px;
+  font-family: "Arial", sans-serif;
+  font-weight: 600;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.steps {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 500px;
+  margin-right: 300px;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.step-number {
+  min-width: 24px;
+  height: 24px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 24px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.step-text {
+  flex: 1;
+}
+
+.icon-whatsapp {
+  vertical-align: middle;
+  width: 18px;
+}
+
+.inline-icon {
+  font-size: 16px;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+
+.chek-out {
+  display: flex;
+}
+.chek-out input {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  vertical-align: middle;
+  position: relative;
+  top: 5px;
+  display: flex;
+}
+.chek-out .input label {
+  font-size: 16px;
+  color: black;
+  font-family: "Arial", sans-serif;
+  margin-right: 10px;
+}
+
+.qr-code img {
+  padding: -1000px;
+  margin-right: 700px;
+  margin-bottom: 500px;
+  position: absolute;
+}
